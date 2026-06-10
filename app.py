@@ -27,6 +27,7 @@ with open("lung_class_names.json", "r") as f:
 
 print("Class names:", class_names)
 
+
 # ── Config ────────────────────────────────────────────────────────────────────
 IMG_HEIGHT = 180
 IMG_WIDTH = 180
